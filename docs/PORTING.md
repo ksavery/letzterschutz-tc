@@ -1,0 +1,20 @@
+# Operation: Letzterschutz (`LET`) — Porting & Verification Log
+
+- **Data staging** (`tools/games.py` `digisounds=True, adlibsfx=True`, `tools/stage.py`): `OLSDL.zip`, `GAMEMAPS.WL6` MD5 `17c4ef8e`, `Wolf3D.pal` (verified against `_gamepal @ 0x428570`), 118 walls, 514 sprites (`Textures.LET.txt`, `tools/gensprites.py`), 135 VGAGRAPH pictures (including status-bar weapon icons `LETV0135..LETV0137`), 27 IMF songs, **52 digitized VSWAP PCM WAVs at 7042 Hz (`Sounds/LET/digi00.wav`..`digi51.wav`)**, and **93 OPL2-rendered AdLib SFX WAVs (`Sounds/LET/adlib000.wav`..`adlib092.wav`)**.
+- **Ported & verified directly against `OLSDL.zip:OpLetztSDL.exe` (unstripped Wolf4SDL symbols)**:
+  - **Sound map (`SndInfo.LET.txt`, `SndSeq.txt`, `Extension.DoorSound()`)**: exact 53-entry `_wolfdigimap @ 0x43a9b0` + `FirstSighting`, `T_Shoot`, `A_DeathScream`, `A_MechaSound` (distinguishing HitlerMech `digi14` vs Robot `digi31`), and `GetBonus` sound indices; `LETDOOR` (`Door 11`) and `LETPUSHWALL` (`Door 12`).
+  - **Custom enemies (`Scripts/Custom/LetActors.zs`, `Data/TileCodes/LET.txt`)**: decoded from `ScanInfoPlane @ 0x414e52`, `SpawnBoss`, `SpawnFakeHitler`, `SpawnGnats`, `_starthitpoints @ 0x438650`, `KillActor`, and `_s_*` state structs:
+    - Tile 300 `LetRobot` (Gyropanzer, `LROB` sprites `436..446`): 550/650/750/850 HP, speed 3 (`0x600`), 5000 pts, drops `FirstAidKit` (`PlaceItemType(4)`), `let/robotsight`/`let/robotstep`/`let/bossfire`/`let/robotdeath`.
+    - Tile 301 `LetJeep` (Armored Jeep, `LJEP` sprites `447..457`): 550/650/750/850 HP, speed 3 (`0x5dc`), 5000 pts, drops `WolfClip` (`PlaceItemType(13)`), `let/fakesight`/`let/bossfire`/`let/jeepdeath`.
+    - Tile 302 `LetMenace` (Phantom Menace, `LMEN` sprites `458..468`): 200/300/400/500 HP, speed 4, 2000 pts, silent sight/death, 8-fireball volley (`T_FakeFire`).
+    - Tile 303 `LetGnats` (Jungle Gnats, `LGNT` sprites `506..513`): 5/10/15/25 HP, speed 2 (`0x320`), 0 pts, `-COUNTKILL`, melee buzz swarm, lies dormant 150 Doom tics (300 Wolf tics) and resurrects (`A_Dormant`).
+    - Per-game stock-type enemy subclasses (`LetGuard`..`LetFettgesicht`) with exact `_starthitpoints` HP, `let/*` sounds, skill/angle/patrol tile args, and `LetHitlerMech` spawning `LetHitler` directly in `Death:`.
+  - **Custom secret weapons & ammo (`Scripts/Custom/LetWeapons.zs`)**: decoded from `_weaponscale @ 0x43a1f4`, `_attackinfo @ 0x43a0b0`, `GiveWeapon`, `GiveAmmo`, `GetBonus`, `GunAttack`, `NapalmShoot`, `KnifeThrow`, `T_BJProjectile`, `A_Explosion`, and `DrawWeapon`:
+    - `LetNapalmLauncher` (tile 71, slot 5, `LNLG` HUD `469..473`, icon `LETV0135`, ammo `LetNapalmAmmo` max 50, pickup gives 8; canister tile 72 gives 4): projectile speed 16 (`0x2000`), trail `LFTR` (`484..487`), direct hit `Random(0,255)*3`, splash `LFHT` (`488..490`) max 200 enemy / 100 player in 152-unit radius (`0x26000`), `let/napalmfire` & `let/napalmhit`.
+    - `LetCobraGun` (tile 73, slot 6, `LCOB` HUD `474..478`, icon `LETV0136`, ammo `LetCobraAmmo` max 50, pickup gives 8; AP ammo tile 74 gives 4): hitscan at **5x** Wolf3D gun damage (`GunAttack @ 0x4113d7`), `let/cobrafire`.
+    - `LetThrowingKnife` (tile 75, slot 7, `LTKN` HUD `479..483`, icon `LETV0137`, ammo `LetKnifeAmmo` max 50, pickup gives 4): silent (`+Weapon.NOALERT`), projectile `L012 FGHI` (`317..320`), speed 16, damage `int(Random(0,255)*1.5)` (`0x43d468`), `let/knifethrow`.
+    - `LetRules`: raises `WolfClip` cap to **250** (`GiveAmmo @ 0x4102c9`) and swaps starter `WolfKnife`/`WolfPistol` to `LetKnife`/`LetPistol`.
+  - **Custom statics & level presentation**: tile 76 `LetTorch` (Tricob's 4-frame animated torch `LTRC ABCD`, sprites `496..499`, dynamic torch light), tiles 77..82 (`LetStat77..82` from `_statinfo[54..59]`, tile 81 bright runway light); exact `VGAClearScreen @ 0x412990` ceiling/floor colors in `Extension.LevelFlats()` (Ep 1 `0x1D/0x19`, Ep 2..4 `0x18/0x19`, Ep 5 & Ep 6 maps 3..4 `0xA0/0x1A`).
+  - **Parity checker**: `tools/check_let.py` (run by `tools/featuretests.sh`).
+- **Not yet ported**:
+  - 3-space pushwall travel distance (`MovePWalls` `0x17f` vs TC stock 2-space pushwalls).

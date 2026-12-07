@@ -1,0 +1,79 @@
+gameinfo
+{
+	AddEventHandlers = "WolfModDefaults", "WolfModProjectiles", "WolfModBlockMarkers", "LetzterschutzLights", "LetRules", "WolfModSmokeTest"
+	StatScreen_Single = "WolfModStats"
+	StatScreen_Coop = "WolfModStats"
+	StatScreen_DM = "WolfModStats"
+	drawreadthis = false // LETZTER.EXE/OpLetztSDL.exe have no Read This
+}
+
+defaultmap
+{
+	NoCrouch
+	NoJump
+	No_Grinding_Polyobj
+	Cluster = -1
+	sky1 = "CEILING"
+}
+
+// Operation: Letzterschutz — 6 episodes (30 active levels: slots ep*10+0..3 + secret ep*10+9)
+map LETL01 "Engineering" { levelnum = 9001 next = LETL02 secretnext = LETL10 par = 120 music = "LETMUS03" }
+map LETL02 "Crew Quarters" { levelnum = 9002 next = LETL03 secretnext = LETL10 par = 120 music = "LETMUS11" }
+map LETL03 "Cargo Hold" { levelnum = 9003 next = LETL04 secretnext = LETL10 par = 120 music = "LETMUS09" }
+map LETL04 "La Cucaracha" { levelnum = 9004 next = LETL11 secretnext = LETL10 par = 120 music = "LETMUS12" }
+map LETL05 "--" { levelnum = 9005 next = LETL06 secretnext = LETL10 par = 120 music = "LETMUS03" }
+map LETL06 "--" { levelnum = 9006 next = LETL07 secretnext = LETL10 par = 120 music = "LETMUS11" }
+map LETL07 "--" { levelnum = 9007 next = LETL08 secretnext = LETL10 par = 120 music = "LETMUS09" }
+map LETL08 "--" { levelnum = 9008 next = LETL09 secretnext = LETL10 par = 120 music = "LETMUS12" }
+map LETL09 "--" { levelnum = 9009 next = LETL10 secretnext = LETL10 par = 120 music = "LETMUS02" }
+map LETL10 "Haunted Sub" { levelnum = 9010 next = LETL03 secretnext = LETL10 par = 120 music = "LETMUS00" }
+map LETL11 "Jungle Intro" { levelnum = 9011 next = LETL12 secretnext = LETL20 par = 120 music = "LETMUS08" }
+map LETL12 "Jungle Camp" { levelnum = 9012 next = LETL13 secretnext = LETL20 par = 120 music = "LETMUS18" }
+map LETL13 "Jungle Pursuit" { levelnum = 9013 next = LETL14 secretnext = LETL20 par = 120 music = "LETMUS17" }
+map LETL14 "Hon Fu" { levelnum = 9014 next = LETL21 secretnext = LETL20 par = 120 music = "LETMUS04" }
+map LETL15 "--" { levelnum = 9015 next = LETL16 secretnext = LETL20 par = 120 music = "LETMUS08" }
+map LETL16 "--" { levelnum = 9016 next = LETL17 secretnext = LETL20 par = 120 music = "LETMUS18" }
+map LETL17 "--" { levelnum = 9017 next = LETL18 secretnext = LETL20 par = 120 music = "LETMUS04" }
+map LETL18 "--" { levelnum = 9018 next = LETL19 secretnext = LETL20 par = 120 music = "LETMUS17" }
+map LETL19 "--" { levelnum = 9019 next = LETL20 secretnext = LETL20 par = 120 music = "LETMUS02" }
+map LETL20 "Haunted Jungle" { levelnum = 9020 next = LETL13 secretnext = LETL20 par = 120 music = "LETMUS01" }
+map LETL21 "Camp Intro" { levelnum = 9021 next = LETL22 secretnext = LETL30 par = 120 music = "LETMUS06" }
+map LETL22 "Camp Main Bldg" { levelnum = 9022 next = LETL23 secretnext = LETL30 par = 120 music = "LETMUS20" }
+map LETL23 "Camp Final Area" { levelnum = 9023 next = LETL24 secretnext = LETL30 par = 120 music = "LETMUS22" }
+map LETL24 "Schwarzritter" { levelnum = 9024 next = LETL31 secretnext = LETL30 par = 120 music = "LETMUS21" }
+map LETL25 "--" { levelnum = 9025 next = LETL26 secretnext = LETL30 par = 120 music = "LETMUS06" }
+map LETL26 "--" { levelnum = 9026 next = LETL27 secretnext = LETL30 par = 120 music = "LETMUS20" }
+map LETL27 "--" { levelnum = 9027 next = LETL28 secretnext = LETL30 par = 120 music = "LETMUS22" }
+map LETL28 "--" { levelnum = 9028 next = LETL29 secretnext = LETL30 par = 120 music = "LETMUS21" }
+map LETL29 "--" { levelnum = 9029 next = LETL30 secretnext = LETL30 par = 120 music = "LETMUS19" }
+map LETL30 "Haunted Camp" { levelnum = 9030 next = LETL23 secretnext = LETL30 par = 120 music = "LETMUS26" }
+map LETL31 "Villa Intro" { levelnum = 9031 next = LETL32 secretnext = LETL40 par = 120 music = "LETMUS03" }
+map LETL32 "Villa 2" { levelnum = 9032 next = LETL33 secretnext = LETL40 par = 120 music = "LETMUS11" }
+map LETL33 "Villa 3" { levelnum = 9033 next = LETL34 secretnext = LETL40 par = 120 music = "LETMUS09" }
+map LETL34 "El Presidente" { levelnum = 9034 next = LETL41 secretnext = LETL40 par = 120 music = "LETMUS12" }
+map LETL35 "--" { levelnum = 9035 next = LETL36 secretnext = LETL40 par = 120 music = "LETMUS03" }
+map LETL36 "--" { levelnum = 9036 next = LETL37 secretnext = LETL40 par = 120 music = "LETMUS11" }
+map LETL37 "--" { levelnum = 9037 next = LETL38 secretnext = LETL40 par = 120 music = "LETMUS09" }
+map LETL38 "--" { levelnum = 9038 next = LETL39 secretnext = LETL40 par = 120 music = "LETMUS12" }
+map LETL39 "--" { levelnum = 9039 next = LETL40 secretnext = LETL40 par = 120 music = "LETMUS02" }
+map LETL40 "Haunted Villa" { levelnum = 9040 next = LETL33 secretnext = LETL40 par = 120 music = "LETMUS00" }
+map LETL41 "Monestary 1" { levelnum = 9041 next = LETL42 secretnext = LETL50 par = 120 music = "LETMUS08" }
+map LETL42 "Monestary 2" { levelnum = 9042 next = LETL43 secretnext = LETL50 par = 120 music = "LETMUS18" }
+map LETL43 "Monestary 3" { levelnum = 9043 next = LETL44 secretnext = LETL50 par = 120 music = "LETMUS17" }
+map LETL44 "Emmet Von Braun" { levelnum = 9044 next = LETL51 secretnext = LETL50 par = 120 music = "LETMUS04" }
+map LETL45 "--" { levelnum = 9045 next = LETL46 secretnext = LETL50 par = 120 music = "LETMUS08" }
+map LETL46 "--" { levelnum = 9046 next = LETL47 secretnext = LETL50 par = 120 music = "LETMUS18" }
+map LETL47 "--" { levelnum = 9047 next = LETL48 secretnext = LETL50 par = 120 music = "LETMUS04" }
+map LETL48 "--" { levelnum = 9048 next = LETL49 secretnext = LETL50 par = 120 music = "LETMUS17" }
+map LETL49 "--" { levelnum = 9049 next = LETL50 secretnext = LETL50 par = 120 music = "LETMUS02" }
+map LETL50 "Haunted Mon." { levelnum = 9050 next = LETL43 secretnext = LETL50 par = 120 music = "LETMUS01" }
+map LETL51 "Airfield Intro" { levelnum = 9051 next = LETL52 secretnext = LETL60 par = 120 music = "LETMUS06" }
+map LETL52 "Airfield 2" { levelnum = 9052 next = LETL53 secretnext = LETL60 par = 120 music = "LETMUS20" }
+map LETL53 "Airfield 3" { levelnum = 9053 next = LETL54 secretnext = LETL60 par = 120 music = "LETMUS22" }
+map LETL54 "Eisenkreiger" { levelnum = 9054 next = EndGame1 secretnext = LETL60 par = 120 music = "LETMUS21" }
+map LETL55 "--" { levelnum = 9055 next = LETL56 secretnext = LETL60 par = 120 music = "LETMUS06" }
+map LETL56 "--" { levelnum = 9056 next = LETL57 secretnext = LETL60 par = 120 music = "LETMUS20" }
+map LETL57 "--" { levelnum = 9057 next = LETL58 secretnext = LETL60 par = 120 music = "LETMUS22" }
+map LETL58 "--" { levelnum = 9058 next = LETL59 secretnext = LETL60 par = 120 music = "LETMUS21" }
+map LETL59 "--" { levelnum = 9059 next = LETL60 secretnext = LETL60 par = 120 music = "LETMUS19" }
+map LETL60 "Haunted AF" { levelnum = 9060 next = LETL53 secretnext = LETL60 par = 120 music = "LETMUS15" }

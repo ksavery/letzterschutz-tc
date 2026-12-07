@@ -1,0 +1,211 @@
+// Operation: Letzterschutz (LET) digitized (7042 Hz) and OPL2 AdLib sounds.
+// Sound-to-digi mapping extracted directly from OpLetztSDL.exe (_wolfdigimap @ 0x43a9b0).
+
+let/digi00  "Sounds/LET/digi00.wav"
+let/digi01  "Sounds/LET/digi01.wav"
+let/digi02  "Sounds/LET/digi02.wav"
+let/digi03  "Sounds/LET/digi03.wav"
+let/digi04  "Sounds/LET/digi04.wav"
+let/digi05  "Sounds/LET/digi05.wav"
+let/digi06  "Sounds/LET/digi06.wav"
+let/digi07  "Sounds/LET/digi07.wav"
+let/digi08  "Sounds/LET/digi08.wav"
+let/digi09  "Sounds/LET/digi09.wav"
+let/digi10  "Sounds/LET/digi10.wav"
+let/digi11  "Sounds/LET/digi11.wav"
+let/digi12  "Sounds/LET/digi12.wav"
+let/digi13  "Sounds/LET/digi13.wav"
+let/digi14  "Sounds/LET/digi14.wav"
+let/digi15  "Sounds/LET/digi15.wav"
+let/digi16  "Sounds/LET/digi16.wav"
+let/digi17  "Sounds/LET/digi17.wav"
+let/digi18  "Sounds/LET/digi18.wav"
+let/digi19  "Sounds/LET/digi19.wav"
+let/digi20  "Sounds/LET/digi20.wav"
+let/digi21  "Sounds/LET/digi21.wav"
+let/digi22  "Sounds/LET/digi22.wav"
+let/digi23  "Sounds/LET/digi23.wav"
+let/digi24  "Sounds/LET/digi24.wav"
+let/digi25  "Sounds/LET/digi25.wav"
+let/digi26  "Sounds/LET/digi26.wav"
+let/digi27  "Sounds/LET/digi27.wav"
+let/digi28  "Sounds/LET/digi28.wav"
+let/digi29  "Sounds/LET/digi29.wav"
+let/digi30  "Sounds/LET/digi30.wav"
+let/digi31  "Sounds/LET/digi31.wav"
+let/digi32  "Sounds/LET/digi32.wav"
+let/digi33  "Sounds/LET/digi33.wav"
+let/digi34  "Sounds/LET/digi34.wav"
+let/digi35  "Sounds/LET/digi35.wav"
+let/digi36  "Sounds/LET/digi36.wav"
+let/digi37  "Sounds/LET/digi37.wav"
+let/digi38  "Sounds/LET/digi38.wav"
+let/digi39  "Sounds/LET/digi39.wav"
+let/digi40  "Sounds/LET/digi40.wav"
+let/digi41  "Sounds/LET/digi41.wav"
+let/digi42  "Sounds/LET/digi42.wav"
+let/digi43  "Sounds/LET/digi43.wav"
+let/digi44  "Sounds/LET/digi44.wav"
+let/digi45  "Sounds/LET/digi45.wav"
+let/digi46  "Sounds/LET/digi46.wav"
+let/digi47  "Sounds/LET/digi47.wav"
+let/digi48  "Sounds/LET/digi48.wav"
+let/digi49  "Sounds/LET/digi49.wav"
+let/digi50  "Sounds/LET/digi50.wav"
+let/digi51  "Sounds/LET/digi51.wav"
+
+let/adlib000  "Sounds/LET/adlib000.wav"
+let/adlib001  "Sounds/LET/adlib001.wav"
+let/adlib002  "Sounds/LET/adlib002.wav"
+let/adlib003  "Sounds/LET/adlib003.wav"
+let/adlib004  "Sounds/LET/adlib004.wav"
+let/adlib005  "Sounds/LET/adlib005.wav"
+let/adlib006  "Sounds/LET/adlib006.wav"
+let/adlib007  "Sounds/LET/adlib007.wav"
+let/adlib008  "Sounds/LET/adlib008.wav"
+let/adlib009  "Sounds/LET/adlib009.wav"
+let/adlib010  "Sounds/LET/adlib010.wav"
+let/adlib011  "Sounds/LET/adlib011.wav"
+let/adlib012  "Sounds/LET/adlib012.wav"
+let/adlib013  "Sounds/LET/adlib013.wav"
+let/adlib014  "Sounds/LET/adlib014.wav"
+let/adlib015  "Sounds/LET/adlib015.wav"
+let/adlib016  "Sounds/LET/adlib016.wav"
+let/adlib017  "Sounds/LET/adlib017.wav"
+let/adlib018  "Sounds/LET/adlib018.wav"
+let/adlib019  "Sounds/LET/adlib019.wav"
+let/adlib020  "Sounds/LET/adlib020.wav"
+let/adlib021  "Sounds/LET/adlib021.wav"
+let/adlib022  "Sounds/LET/adlib022.wav"
+let/adlib023  "Sounds/LET/adlib023.wav"
+let/adlib024  "Sounds/LET/adlib024.wav"
+let/adlib025  "Sounds/LET/adlib025.wav"
+let/adlib026  "Sounds/LET/adlib026.wav"
+let/adlib027  "Sounds/LET/adlib027.wav"
+let/adlib028  "Sounds/LET/adlib028.wav"
+let/adlib029  "Sounds/LET/adlib029.wav"
+let/adlib030  "Sounds/LET/adlib030.wav"
+let/adlib031  "Sounds/LET/adlib031.wav"
+let/adlib032  "Sounds/LET/adlib032.wav"
+let/adlib033  "Sounds/LET/adlib033.wav"
+let/adlib034  "Sounds/LET/adlib034.wav"
+let/adlib035  "Sounds/LET/adlib035.wav"
+let/adlib036  "Sounds/LET/adlib036.wav"
+let/adlib037  "Sounds/LET/adlib037.wav"
+let/adlib038  "Sounds/LET/adlib038.wav"
+let/adlib039  "Sounds/LET/adlib039.wav"
+let/adlib040  "Sounds/LET/adlib040.wav"
+let/adlib041  "Sounds/LET/adlib041.wav"
+let/adlib042  "Sounds/LET/adlib042.wav"
+let/adlib043  "Sounds/LET/adlib043.wav"
+let/adlib044  "Sounds/LET/adlib044.wav"
+let/adlib045  "Sounds/LET/adlib045.wav"
+let/adlib046  "Sounds/LET/adlib046.wav"
+let/adlib047  "Sounds/LET/adlib047.wav"
+let/adlib048  "Sounds/LET/adlib048.wav"
+let/adlib049  "Sounds/LET/adlib049.wav"
+let/adlib050  "Sounds/LET/adlib050.wav"
+let/adlib051  "Sounds/LET/adlib051.wav"
+let/adlib052  "Sounds/LET/adlib052.wav"
+let/adlib053  "Sounds/LET/adlib053.wav"
+let/adlib054  "Sounds/LET/adlib054.wav"
+let/adlib055  "Sounds/LET/adlib055.wav"
+let/adlib056  "Sounds/LET/adlib056.wav"
+let/adlib057  "Sounds/LET/adlib057.wav"
+let/adlib058  "Sounds/LET/adlib058.wav"
+let/adlib059  "Sounds/LET/adlib059.wav"
+let/adlib060  "Sounds/LET/adlib060.wav"
+let/adlib061  "Sounds/LET/adlib061.wav"
+let/adlib062  "Sounds/LET/adlib062.wav"
+let/adlib063  "Sounds/LET/adlib063.wav"
+let/adlib064  "Sounds/LET/adlib064.wav"
+let/adlib065  "Sounds/LET/adlib065.wav"
+let/adlib066  "Sounds/LET/adlib066.wav"
+let/adlib067  "Sounds/LET/adlib067.wav"
+let/adlib068  "Sounds/LET/adlib068.wav"
+let/adlib069  "Sounds/LET/adlib069.wav"
+let/adlib070  "Sounds/LET/adlib070.wav"
+let/adlib071  "Sounds/LET/adlib071.wav"
+let/adlib072  "Sounds/LET/adlib072.wav"
+let/adlib073  "Sounds/LET/adlib073.wav"
+let/adlib074  "Sounds/LET/adlib074.wav"
+let/adlib075  "Sounds/LET/adlib075.wav"
+let/adlib076  "Sounds/LET/adlib076.wav"
+let/adlib077  "Sounds/LET/adlib077.wav"
+let/adlib078  "Sounds/LET/adlib078.wav"
+let/adlib079  "Sounds/LET/adlib079.wav"
+let/adlib080  "Sounds/LET/adlib080.wav"
+let/adlib081  "Sounds/LET/adlib081.wav"
+let/adlib082  "Sounds/LET/adlib082.wav"
+let/adlib083  "Sounds/LET/adlib083.wav"
+let/adlib084  "Sounds/LET/adlib084.wav"
+let/adlib085  "Sounds/LET/adlib085.wav"
+let/adlib086  "Sounds/LET/adlib086.wav"
+let/adlib087  "Sounds/LET/adlib087.wav"
+let/adlib088  "Sounds/LET/adlib088.wav"
+let/adlib089  "Sounds/LET/adlib089.wav"
+let/adlib090  "Sounds/LET/adlib090.wav"
+let/adlib091  "Sounds/LET/adlib091.wav"
+let/adlib092  "Sounds/LET/adlib092.wav"
+
+// Semantic aliases from OpLetztSDL.exe (_wolfdigimap + FirstSighting/T_Shoot/A_DeathScream/GetBonus)
+$alias let/halt           let/digi00
+$alias let/dogbark        let/digi01
+$alias let/closedoor      let/digi02
+$alias let/opendoor       let/digi03
+$alias let/machinegun     let/digi04
+$alias let/pistol         let/digi05
+$alias let/gatling        let/digi06
+$alias let/schutzad       let/digi07
+$alias let/gutentag       let/digi08
+$alias let/mutti          let/digi09
+$alias let/bossfire       let/digi10
+$alias let/ssfire         let/digi11
+$alias let/death1         let/digi12
+$alias let/death2         let/digi13
+$alias let/mechastep      let/digi14
+$alias let/pushwall       let/digi15
+$alias let/dogdeath       let/digi16
+$alias let/mutantdeath    let/digi17
+$alias let/hitlersight    let/digi18
+$alias let/hitlerdeath    let/digi19
+$alias let/leben          let/digi20
+$alias let/nazifire       let/digi21
+$alias let/fakesight      let/digi23
+$alias let/schabbsdeath   let/digi24
+$alias let/schabbssight   let/digi25
+$alias let/fakedeath      let/digi26
+$alias let/spion          let/digi27
+$alias let/neinsovas      let/digi28
+$alias let/robotstep      let/digi31
+$alias let/mechadeath     let/digi33
+$alias let/death5         let/digi34
+$alias let/death6         let/digi35
+$alias let/giftdeath      let/digi36
+$alias let/giftsight      let/digi37
+$alias let/fatsight       let/digi38
+$alias let/death7         let/digi40
+$alias let/death8         let/digi41
+$alias let/death9         let/digi42
+$alias let/gretelsight    let/digi43
+$alias let/greteldeath    let/digi44
+$alias let/fatdeath       let/digi45
+$alias let/jeepdeath      let/digi46
+$alias let/robotsight     let/digi47
+$alias let/robotdeath     let/digi48
+$alias let/napalmfire     let/digi49
+$alias let/cobrafire      let/digi50
+$alias let/knifethrow     let/digi51
+
+$random let/guarddeath { let/death1 let/death2 let/death5 let/death6 let/death7 let/death8 let/death9 }
+
+$alias let/dogattack      let/adlib002
+$alias let/schabbsthrow   let/adlib008
+$alias let/getkey         let/adlib012
+$alias let/knife          let/adlib023
+$alias let/getmachine     let/adlib030
+$alias let/getammo        let/adlib031
+$alias let/getgatling     let/adlib038
+$alias let/flamethrower   let/adlib069
+$alias let/missilefire    let/adlib085
+$alias let/napalmhit      let/adlib086

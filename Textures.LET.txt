@@ -1,0 +1,86 @@
+// Textures.LET: Sprite namespace declarations for all 514 VSWAP.LET sprites
+Sprite "LROBA0", 64, 64 { }
+Sprite "LROBB0", 64, 64 { }
+Sprite "LROBC0", 64, 64 { }
+Sprite "LROBD0", 64, 64 { }
+Sprite "LROBE0", 64, 64 { }
+Sprite "LROBF0", 64, 64 { }
+Sprite "LROBG0", 64, 64 { }
+Sprite "LROBH0", 64, 64 { }
+Sprite "LROBI0", 64, 64 { }
+Sprite "LROBJ0", 64, 64 { }
+Sprite "LROBK0", 64, 64 { }
+Sprite "LJEPA0", 64, 64 { }
+Sprite "LJEPB0", 64, 64 { }
+Sprite "LJEPC0", 64, 64 { }
+Sprite "LJEPD0", 64, 64 { }
+Sprite "LJEPE0", 64, 64 { }
+Sprite "LJEPF0", 64, 64 { }
+Sprite "LJEPG0", 64, 64 { }
+Sprite "LJEPH0", 64, 64 { }
+Sprite "LJEPI0", 64, 64 { }
+Sprite "LJEPJ0", 64, 64 { }
+Sprite "LJEPK0", 64, 64 { }
+Sprite "LMENA0", 64, 64 { }
+Sprite "LMENB0", 64, 64 { }
+Sprite "LMENC0", 64, 64 { }
+Sprite "LMEND0", 64, 64 { }
+Sprite "LMENE0", 64, 64 { }
+Sprite "LMENF0", 64, 64 { }
+Sprite "LMENG0", 64, 64 { }
+Sprite "LMENH0", 64, 64 { }
+Sprite "LMENI0", 64, 64 { }
+Sprite "LMENJ0", 64, 64 { }
+Sprite "LMENK0", 64, 64 { }
+Sprite "LNLGA0", 64, 64 { }
+Sprite "LNLGB0", 64, 64 { }
+Sprite "LNLGC0", 64, 64 { }
+Sprite "LNLGD0", 64, 64 { }
+Sprite "LNLGE0", 64, 64 { }
+Sprite "LCOBA0", 64, 64 { }
+Sprite "LCOBB0", 64, 64 { }
+Sprite "LCOBC0", 64, 64 { }
+Sprite "LCOBD0", 64, 64 { }
+Sprite "LCOBE0", 64, 64 { }
+Sprite "LTKNA0", 64, 64 { }
+Sprite "LTKNB0", 64, 64 { }
+Sprite "LTKNC0", 64, 64 { }
+Sprite "LTKND0", 64, 64 { }
+Sprite "LTKNE0", 64, 64 { }
+Sprite "LFTRA0", 64, 64 { }
+Sprite "LFTRB0", 64, 64 { }
+Sprite "LFTRC0", 64, 64 { }
+Sprite "LFTRD0", 64, 64 { }
+Sprite "LFHTA0", 64, 64 { }
+Sprite "LFHTB0", 64, 64 { }
+Sprite "LFHTC0", 64, 64 { }
+Sprite "L018X0", 64, 64 { }
+Sprite "L018Y0", 64, 64 { }
+Sprite "L018Z0", 64, 64 { }
+Sprite "L019A0", 64, 64 { }
+Sprite "L019B0", 64, 64 { }
+Sprite "LTRCA0", 64, 64 { }
+Sprite "LTRCB0", 64, 64 { }
+Sprite "LTRCC0", 64, 64 { }
+Sprite "LTRCD0", 64, 64 { }
+Sprite "L019G0", 64, 64 { }
+Sprite "L019H0", 64, 64 { }
+Sprite "L019I0", 64, 64 { }
+Sprite "L019J0", 64, 64 { }
+Sprite "L019K0", 64, 64 { }
+Sprite "L019L0", 64, 64 { }
+Sprite "LGNTA0", 64, 64 { }
+Sprite "LGNTB0", 64, 64 { }
+Sprite "LGNTC0", 64, 64 { }
+Sprite "LGNTD0", 64, 64 { }
+Sprite "LGNTE0", 64, 64 { }
+Sprite "LGNTF0", 64, 64 { }
+Sprite "LGNTG0", 64, 64 { }
+Sprite "LGNTH0", 64, 64 { }
+
+// The automap's X over solid things (Scripts/WolfModBase/MapBlocks.zs, from areyep-tc)
+Sprite AMBKA0, 32, 32
+{
+	Offset 16, 16
+	Patch "Patches/AMBLOCK.png", 0, 0
+}

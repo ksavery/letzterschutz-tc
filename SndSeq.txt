@@ -1,0 +1,13 @@
+// Operation: Letzterschutz door and pushwall sound sequences.
+
+:LETDOOR
+	door 11
+	play let/opendoor
+	stopsound let/closedoor
+end
+
+:LETPUSHWALL
+	door 12
+	play let/pushwall
+	nostopcutoff
+end

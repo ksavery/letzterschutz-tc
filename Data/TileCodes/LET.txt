@@ -1,0 +1,482 @@
+// LET: map tile and object codes -> walls, doors and actors
+
+LET
+{
+	0
+	{
+		Walls
+		{
+			Default
+			{
+				Tiles = 0x01-0x3B, 0x55;
+				Flags = Wall;
+			}
+			0x01
+			{
+				Pattern = "LET/Wall0000", "LET/Wall0001";
+			}
+			0x02
+			{
+				Pattern = "LET/Wall0002", "LET/Wall0003";
+			}
+			0x03
+			{
+				Pattern = "LET/Wall0004", "LET/Wall0005";
+			}
+			0x04
+			{
+				Pattern = "LET/Wall0006", "LET/Wall0007";
+			}
+			0x05
+			{
+				Pattern = "LET/Wall0008", "LET/Wall0009";
+			}
+			0x06
+			{
+				Pattern = "LET/Wall0010", "LET/Wall0011";
+			}
+			0x07
+			{
+				Pattern = "LET/Wall0012", "LET/Wall0013";
+			}
+			0x08
+			{
+				Pattern = "LET/Wall0014", "LET/Wall0015";
+			}
+			0x09
+			{
+				Pattern = "LET/Wall0016", "LET/Wall0017";
+			}
+			0x0A
+			{
+				Pattern = "LET/Wall0018", "LET/Wall0019";
+			}
+			0x0B
+			{
+				Pattern = "LET/Wall0020", "LET/Wall0021";
+			}
+			0x0C
+			{
+				Pattern = "LET/Wall0022", "LET/Wall0023";
+			}
+			0x0D
+			{
+				Pattern = "LET/Wall0024", "LET/Wall0025";
+			}
+			0x0E
+			{
+				Pattern = "LET/Wall0026", "LET/Wall0027";
+			}
+			0x0F
+			{
+				Pattern = "LET/Wall0028", "LET/Wall0029";
+			}
+			0x10
+			{
+				Pattern = "LET/Wall0030", "LET/Wall0031";
+			}
+			0x11
+			{
+				Pattern = "LET/Wall0032", "LET/Wall0033";
+			}
+			0x12
+			{
+				Pattern = "LET/Wall0034", "LET/Wall0035";
+			}
+			0x13
+			{
+				Pattern = "LET/Wall0036", "LET/Wall0037";
+			}
+			0x14
+			{
+				Pattern = "LET/Wall0038", "LET/Wall0039";
+			}
+			0x15
+			{
+				Pattern = "LET/Wall0040", "LET/Wall0041";
+				Special = 80, 10; // the elevator switch ends the level (the TC's default, lost when a game redefines 0x15)
+				Flags = Directional;
+			}
+			0x16
+			{
+				Pattern = "LET/Wall0042", "LET/Wall0043";
+				Flags = Directional;
+			}
+			0x17
+			{
+				Pattern = "LET/Wall0044", "LET/Wall0045";
+			}
+			0x18
+			{
+				Pattern = "LET/Wall0046", "LET/Wall0047";
+			}
+			0x19
+			{
+				Pattern = "LET/Wall0048", "LET/Wall0049";
+			}
+			0x1A
+			{
+				Pattern = "LET/Wall0050", "LET/Wall0051";
+			}
+			0x1B
+			{
+				Pattern = "LET/Wall0052", "LET/Wall0053";
+			}
+			0x1C
+			{
+				Pattern = "LET/Wall0054", "LET/Wall0055";
+			}
+			0x1D
+			{
+				Pattern = "LET/Wall0056", "LET/Wall0057";
+			}
+			0x1E
+			{
+				Pattern = "LET/Wall0058", "LET/Wall0059";
+			}
+			0x1F
+			{
+				Pattern = "LET/Wall0060", "LET/Wall0061";
+			}
+			0x20
+			{
+				Pattern = "LET/Wall0062", "LET/Wall0063";
+			}
+			0x21
+			{
+				Pattern = "LET/Wall0064", "LET/Wall0065";
+			}
+			0x22
+			{
+				Pattern = "LET/Wall0066", "LET/Wall0067";
+			}
+			0x23
+			{
+				Pattern = "LET/Wall0068", "LET/Wall0069";
+			}
+			0x24
+			{
+				Pattern = "LET/Wall0070", "LET/Wall0071";
+			}
+			0x25
+			{
+				Pattern = "LET/Wall0072", "LET/Wall0073";
+			}
+			0x26
+			{
+				Pattern = "LET/Wall0074", "LET/Wall0075";
+			}
+			0x27
+			{
+				Pattern = "LET/Wall0076", "LET/Wall0077";
+			}
+			0x28
+			{
+				Pattern = "LET/Wall0078", "LET/Wall0079";
+			}
+			0x29
+			{
+				Pattern = "LET/Wall0080", "LET/Wall0081";
+			}
+			0x2A
+			{
+				Pattern = "LET/Wall0082", "LET/Wall0083";
+			}
+			0x2B
+			{
+				Pattern = "LET/Wall0084", "LET/Wall0085";
+			}
+			0x2C
+			{
+				Pattern = "LET/Wall0086", "LET/Wall0087";
+			}
+			0x2D
+			{
+				Pattern = "LET/Wall0088", "LET/Wall0089";
+			}
+			0x2E
+			{
+				Pattern = "LET/Wall0090", "LET/Wall0091";
+			}
+			0x2F
+			{
+				Pattern = "LET/Wall0092", "LET/Wall0093";
+			}
+			0x30
+			{
+				Pattern = "LET/Wall0094", "LET/Wall0095";
+			}
+			0x31
+			{
+				Pattern = "LET/Wall0096", "LET/Wall0097";
+			}
+			0x32
+			{
+				Pattern = "LET/Wall0098", "LET/Wall0099";
+			}
+			0x33
+			{
+				Pattern = "LET/Wall0100", "LET/Wall0101";
+			}
+			0x34
+			{
+				Pattern = "LET/Wall0102", "LET/Wall0103";
+			}
+			0x35
+			{
+				Pattern = "LET/Wall0104", "LET/Wall0105";
+			}
+			0x36
+			{
+				Pattern = "LET/Wall0106", "LET/Wall0107";
+			}
+			0x37
+			{
+				Pattern = "LET/Wall0108", "LET/Wall0109";
+			}
+			0x38
+			{
+				Pattern = "LET/Wall0110", "LET/Wall0111";
+			}
+			0x39
+			{
+				Pattern = "LET/Wall0112", "LET/Wall0113";
+			}
+			0x3A
+			{
+				Pattern = "LET/Wall0114", "LET/Wall0115";
+			}
+			0x3B
+			{
+				Pattern = "LET/Wall0116", "LET/Wall0117";
+			}
+			// 0x55: the stock elevator-switch wall (wall 21's pages), as the TC's default has it
+			0x55
+			{
+				Pattern = "LET/Wall0040", "LET/Wall0041";
+				Flags = Directional;
+			}
+		}
+
+		// OpLetztSDL.exe SetupGameLevel: every code from 106 up is floor (tile < 0x6A is a
+		// wall), so LET's floor codes 150-203 are floors too, not missing walls
+		Floors
+		{
+			Default
+			{
+				Tiles = 0x00, 0x6A-0xFF;
+				Flags = Floor;
+			}
+			0x6A
+			{
+				Flags = Ambush;
+			}
+			0x6B
+			{
+				Flags = SecretExit;
+			}
+		}
+
+		Doors
+		{
+			Default
+			{
+				Tiles = 0x5A, 0x5B;
+				Pattern = "LET/Wall0110", "LET/Wall0111";
+				Frame = "LET/Wall0112", "LET/Wall0113";
+				Flags = Door;
+			}
+
+			Locked
+			{
+				Default
+				{
+					Tiles = 0x5C-0x63;
+					Pattern = "LET/Wall0116", "LET/Wall0117";
+					Frame = "LET/Wall0112", "LET/Wall0113";
+					Flags = Door;
+				}
+				0x5C { Key = 1; }
+				0x5D { Key = 1; }
+				0x5E { Key = 2; }
+				0x5F { Key = 2; }
+				0x60 { Key = 3; }
+				0x61 { Key = 3; }
+				0x62 { Key = 4; }
+				0x63 { Key = 4; }
+			}
+
+			Elevator
+			{
+				Default
+				{
+					Tiles = 0x64, 0x65;
+					Pattern = "LET/Wall0114", "LET/Wall0115";
+					Frame = "LET/Wall0112", "LET/Wall0113";
+					Flags = Door;
+				}
+			}
+
+			Extra
+			{
+				Default
+				{
+					Tiles = 0x66-0x69;
+					Pattern = "LET/Wall0110", "LET/Wall0111";
+					Frame = "LET/Wall0112", "LET/Wall0113";
+					Flags = Door;
+				}
+			}
+		}
+	}
+
+	1
+	{
+		99 = "LetExitTile"; // EXITTILE: VictoryTile
+		50 = "LetMachineGun";
+		51 = "LetChaingun";
+		71 = "LetNapalmLauncher";
+		72 = "LetNapalmAmmo";
+		73 = "LetCobraGun";
+		74 = "LetCobraAmmo";
+		75 = "LetThrowingKnife";
+		76 = "LetTorch";
+		77 = "LetStat77";
+		78 = "LetStat78";
+		79 = "LetStat79";
+		80 = "LetStat80";
+		81 = "LetStat81";
+		82 = "LetStat82";
+		108 = "LetGuard", 1, 0, 0;
+		109 = "LetGuard", 1, 90, 0;
+		110 = "LetGuard", 1, 180, 0;
+		111 = "LetGuard", 1, 270, 0;
+		112 = "LetGuard", 1, 0, 1;
+		113 = "LetGuard", 1, 90, 1;
+		114 = "LetGuard", 1, 180, 1;
+		115 = "LetGuard", 1, 270, 1;
+		116 = "LetOfficer", 1, 0, 0;
+		117 = "LetOfficer", 1, 90, 0;
+		118 = "LetOfficer", 1, 180, 0;
+		119 = "LetOfficer", 1, 270, 0;
+		120 = "LetOfficer", 1, 0, 1;
+		121 = "LetOfficer", 1, 90, 1;
+		122 = "LetOfficer", 1, 180, 1;
+		123 = "LetOfficer", 1, 270, 1;
+		126 = "LetSS", 1, 0, 0;
+		127 = "LetSS", 1, 90, 0;
+		128 = "LetSS", 1, 180, 0;
+		129 = "LetSS", 1, 270, 0;
+		130 = "LetSS", 1, 0, 1;
+		131 = "LetSS", 1, 90, 1;
+		132 = "LetSS", 1, 180, 1;
+		133 = "LetSS", 1, 270, 1;
+		134 = "LetDog", 1, 0, 0;
+		135 = "LetDog", 1, 90, 0;
+		136 = "LetDog", 1, 180, 0;
+		137 = "LetDog", 1, 270, 0;
+		138 = "LetDog", 1, 0, 1;
+		139 = "LetDog", 1, 90, 1;
+		140 = "LetDog", 1, 180, 1;
+		141 = "LetDog", 1, 270, 1;
+		144 = "LetGuard", 3, 0, 0;
+		145 = "LetGuard", 3, 90, 0;
+		146 = "LetGuard", 3, 180, 0;
+		147 = "LetGuard", 3, 270, 0;
+		148 = "LetGuard", 3, 0, 1;
+		149 = "LetGuard", 3, 90, 1;
+		150 = "LetGuard", 3, 180, 1;
+		151 = "LetGuard", 3, 270, 1;
+		152 = "LetOfficer", 3, 0, 0;
+		153 = "LetOfficer", 3, 90, 0;
+		154 = "LetOfficer", 3, 180, 0;
+		155 = "LetOfficer", 3, 270, 0;
+		156 = "LetOfficer", 3, 0, 1;
+		157 = "LetOfficer", 3, 90, 1;
+		158 = "LetOfficer", 3, 180, 1;
+		159 = "LetOfficer", 3, 270, 1;
+		160 = "LetFakeHitler", 1, 0, 0;
+		162 = "LetSS", 3, 0, 0;
+		163 = "LetSS", 3, 90, 0;
+		164 = "LetSS", 3, 180, 0;
+		165 = "LetSS", 3, 270, 0;
+		166 = "LetSS", 3, 0, 1;
+		167 = "LetSS", 3, 90, 1;
+		168 = "LetSS", 3, 180, 1;
+		169 = "LetSS", 3, 270, 1;
+		170 = "LetDog", 3, 0, 0;
+		171 = "LetDog", 3, 90, 0;
+		172 = "LetDog", 3, 180, 0;
+		173 = "LetDog", 3, 270, 0;
+		174 = "LetDog", 3, 0, 1;
+		175 = "LetDog", 3, 90, 1;
+		176 = "LetDog", 3, 180, 1;
+		177 = "LetDog", 3, 270, 1;
+		178 = "LetHitlerMech", 1, 0, 0;
+		179 = "LetFettgesicht", 1, 0, 0;
+		180 = "LetGuard", 4, 0, 0;
+		181 = "LetGuard", 4, 90, 0;
+		182 = "LetGuard", 4, 180, 0;
+		183 = "LetGuard", 4, 270, 0;
+		184 = "LetGuard", 4, 0, 1;
+		185 = "LetGuard", 4, 90, 1;
+		186 = "LetGuard", 4, 180, 1;
+		187 = "LetGuard", 4, 270, 1;
+		188 = "LetOfficer", 4, 0, 0;
+		189 = "LetOfficer", 4, 90, 0;
+		190 = "LetOfficer", 4, 180, 0;
+		191 = "LetOfficer", 4, 270, 0;
+		192 = "LetOfficer", 4, 0, 1;
+		193 = "LetOfficer", 4, 90, 1;
+		194 = "LetOfficer", 4, 180, 1;
+		195 = "LetOfficer", 4, 270, 1;
+		196 = "LetSchabbs", 1, 0, 0;
+		197 = "LetGretel", 1, 0, 0;
+		198 = "LetSS", 4, 0, 0;
+		199 = "LetSS", 4, 90, 0;
+		200 = "LetSS", 4, 180, 0;
+		201 = "LetSS", 4, 270, 0;
+		202 = "LetSS", 4, 0, 1;
+		203 = "LetSS", 4, 90, 1;
+		204 = "LetSS", 4, 180, 1;
+		205 = "LetSS", 4, 270, 1;
+		206 = "LetDog", 4, 0, 0;
+		207 = "LetDog", 4, 90, 0;
+		208 = "LetDog", 4, 180, 0;
+		209 = "LetDog", 4, 270, 0;
+		210 = "LetDog", 4, 0, 1;
+		211 = "LetDog", 4, 90, 1;
+		212 = "LetDog", 4, 180, 1;
+		213 = "LetDog", 4, 270, 1;
+		214 = "LetHans", 1, 0, 0;
+		215 = "LetGiftmacher", 1, 0, 0;
+		216 = "LetMutant", 1, 0, 0;
+		217 = "LetMutant", 1, 90, 0;
+		218 = "LetMutant", 1, 180, 0;
+		219 = "LetMutant", 1, 270, 0;
+		220 = "LetMutant", 1, 0, 1;
+		221 = "LetMutant", 1, 90, 1;
+		222 = "LetMutant", 1, 180, 1;
+		223 = "LetMutant", 1, 270, 1;
+		234 = "LetMutant", 3, 0, 0;
+		235 = "LetMutant", 3, 90, 0;
+		236 = "LetMutant", 3, 180, 0;
+		237 = "LetMutant", 3, 270, 0;
+		238 = "LetMutant", 3, 0, 1;
+		239 = "LetMutant", 3, 90, 1;
+		240 = "LetMutant", 3, 180, 1;
+		241 = "LetMutant", 3, 270, 1;
+		252 = "LetMutant", 4, 0, 0;
+		253 = "LetMutant", 4, 90, 0;
+		254 = "LetMutant", 4, 180, 0;
+		255 = "LetMutant", 4, 270, 0;
+		256 = "LetMutant", 4, 0, 1;
+		257 = "LetMutant", 4, 90, 1;
+		258 = "LetMutant", 4, 180, 1;
+		259 = "LetMutant", 4, 270, 1;
+		300 = "LetRobot", 1, 0, 0;
+		301 = "LetJeep", 1, 0, 0;
+		302 = "LetMenace", 1, 0, 0;
+		303 = "LetGnats", 1, 0, 0;
+	}
+}

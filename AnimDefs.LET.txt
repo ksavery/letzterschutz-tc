@@ -1,0 +1,198 @@
+// AnimDefs.LET: VSWAP textures and sprite offsets
+// 118 walls, 514 sprites
+canvastexture "LET/Wall0000" 64 64
+canvastexture "LET/Wall0001" 64 64
+canvastexture "LET/Wall0002" 64 64
+canvastexture "LET/Wall0003" 64 64
+canvastexture "LET/Wall0004" 64 64
+canvastexture "LET/Wall0005" 64 64
+canvastexture "LET/Wall0006" 64 64
+canvastexture "LET/Wall0007" 64 64
+canvastexture "LET/Wall0008" 64 64
+canvastexture "LET/Wall0009" 64 64
+canvastexture "LET/Wall0010" 64 64
+canvastexture "LET/Wall0011" 64 64
+canvastexture "LET/Wall0012" 64 64
+canvastexture "LET/Wall0013" 64 64
+canvastexture "LET/Wall0014" 64 64
+canvastexture "LET/Wall0015" 64 64
+canvastexture "LET/Wall0016" 64 64
+canvastexture "LET/Wall0017" 64 64
+canvastexture "LET/Wall0018" 64 64
+canvastexture "LET/Wall0019" 64 64
+canvastexture "LET/Wall0020" 64 64
+canvastexture "LET/Wall0021" 64 64
+canvastexture "LET/Wall0022" 64 64
+canvastexture "LET/Wall0023" 64 64
+canvastexture "LET/Wall0024" 64 64
+canvastexture "LET/Wall0025" 64 64
+canvastexture "LET/Wall0026" 64 64
+canvastexture "LET/Wall0027" 64 64
+canvastexture "LET/Wall0028" 64 64
+canvastexture "LET/Wall0029" 64 64
+canvastexture "LET/Wall0030" 64 64
+canvastexture "LET/Wall0031" 64 64
+canvastexture "LET/Wall0032" 64 64
+canvastexture "LET/Wall0033" 64 64
+canvastexture "LET/Wall0034" 64 64
+canvastexture "LET/Wall0035" 64 64
+canvastexture "LET/Wall0036" 64 64
+canvastexture "LET/Wall0037" 64 64
+canvastexture "LET/Wall0038" 64 64
+canvastexture "LET/Wall0039" 64 64
+canvastexture "LET/Wall0040" 64 64
+canvastexture "LET/Wall0041" 64 64
+canvastexture "LET/Wall0042" 64 64
+canvastexture "LET/Wall0043" 64 64
+canvastexture "LET/Wall0044" 64 64
+canvastexture "LET/Wall0045" 64 64
+canvastexture "LET/Wall0046" 64 64
+canvastexture "LET/Wall0047" 64 64
+canvastexture "LET/Wall0048" 64 64
+canvastexture "LET/Wall0049" 64 64
+canvastexture "LET/Wall0050" 64 64
+canvastexture "LET/Wall0051" 64 64
+canvastexture "LET/Wall0052" 64 64
+canvastexture "LET/Wall0053" 64 64
+canvastexture "LET/Wall0054" 64 64
+canvastexture "LET/Wall0055" 64 64
+canvastexture "LET/Wall0056" 64 64
+canvastexture "LET/Wall0057" 64 64
+canvastexture "LET/Wall0058" 64 64
+canvastexture "LET/Wall0059" 64 64
+canvastexture "LET/Wall0060" 64 64
+canvastexture "LET/Wall0061" 64 64
+canvastexture "LET/Wall0062" 64 64
+canvastexture "LET/Wall0063" 64 64
+canvastexture "LET/Wall0064" 64 64
+canvastexture "LET/Wall0065" 64 64
+canvastexture "LET/Wall0066" 64 64
+canvastexture "LET/Wall0067" 64 64
+canvastexture "LET/Wall0068" 64 64
+canvastexture "LET/Wall0069" 64 64
+canvastexture "LET/Wall0070" 64 64
+canvastexture "LET/Wall0071" 64 64
+canvastexture "LET/Wall0072" 64 64
+canvastexture "LET/Wall0073" 64 64
+canvastexture "LET/Wall0074" 64 64
+canvastexture "LET/Wall0075" 64 64
+canvastexture "LET/Wall0076" 64 64
+canvastexture "LET/Wall0077" 64 64
+canvastexture "LET/Wall0078" 64 64
+canvastexture "LET/Wall0079" 64 64
+canvastexture "LET/Wall0080" 64 64
+canvastexture "LET/Wall0081" 64 64
+canvastexture "LET/Wall0082" 64 64
+canvastexture "LET/Wall0083" 64 64
+canvastexture "LET/Wall0084" 64 64
+canvastexture "LET/Wall0085" 64 64
+canvastexture "LET/Wall0086" 64 64
+canvastexture "LET/Wall0087" 64 64
+canvastexture "LET/Wall0088" 64 64
+canvastexture "LET/Wall0089" 64 64
+canvastexture "LET/Wall0090" 64 64
+canvastexture "LET/Wall0091" 64 64
+canvastexture "LET/Wall0092" 64 64
+canvastexture "LET/Wall0093" 64 64
+canvastexture "LET/Wall0094" 64 64
+canvastexture "LET/Wall0095" 64 64
+canvastexture "LET/Wall0096" 64 64
+canvastexture "LET/Wall0097" 64 64
+canvastexture "LET/Wall0098" 64 64
+canvastexture "LET/Wall0099" 64 64
+canvastexture "LET/Wall0100" 64 64
+canvastexture "LET/Wall0101" 64 64
+canvastexture "LET/Wall0102" 64 64
+canvastexture "LET/Wall0103" 64 64
+canvastexture "LET/Wall0104" 64 64
+canvastexture "LET/Wall0105" 64 64
+canvastexture "LET/Wall0106" 64 64
+canvastexture "LET/Wall0107" 64 64
+canvastexture "LET/Wall0108" 64 64
+canvastexture "LET/Wall0109" 64 64
+canvastexture "LET/Wall0110" 64 64
+canvastexture "LET/Wall0111" 64 64
+canvastexture "LET/Wall0112" 64 64
+canvastexture "LET/Wall0113" 64 64
+canvastexture "LET/Wall0114" 64 64
+canvastexture "LET/Wall0115" 64 64
+canvastexture "LET/Wall0116" 64 64
+canvastexture "LET/Wall0117" 64 64
+canvastexture "LROBA0" 64 64 translucent offset 32 64
+canvastexture "LROBB0" 64 64 translucent offset 32 64
+canvastexture "LROBC0" 64 64 translucent offset 32 64
+canvastexture "LROBD0" 64 64 translucent offset 32 64
+canvastexture "LROBE0" 64 64 translucent offset 32 64
+canvastexture "LROBF0" 64 64 translucent offset 32 64
+canvastexture "LROBG0" 64 64 translucent offset 32 64
+canvastexture "LROBH0" 64 64 translucent offset 32 64
+canvastexture "LROBI0" 64 64 translucent offset 32 64
+canvastexture "LROBJ0" 64 64 translucent offset 32 64
+canvastexture "LROBK0" 64 64 translucent offset 32 64
+canvastexture "LJEPA0" 64 64 translucent offset 32 64
+canvastexture "LJEPB0" 64 64 translucent offset 32 64
+canvastexture "LJEPC0" 64 64 translucent offset 32 64
+canvastexture "LJEPD0" 64 64 translucent offset 32 64
+canvastexture "LJEPE0" 64 64 translucent offset 32 64
+canvastexture "LJEPF0" 64 64 translucent offset 32 64
+canvastexture "LJEPG0" 64 64 translucent offset 32 64
+canvastexture "LJEPH0" 64 64 translucent offset 32 64
+canvastexture "LJEPI0" 64 64 translucent offset 32 64
+canvastexture "LJEPJ0" 64 64 translucent offset 32 64
+canvastexture "LJEPK0" 64 64 translucent offset 32 64
+canvastexture "LMENA0" 64 64 translucent offset 32 64
+canvastexture "LMENB0" 64 64 translucent offset 32 64
+canvastexture "LMENC0" 64 64 translucent offset 32 64
+canvastexture "LMEND0" 64 64 translucent offset 32 64
+canvastexture "LMENE0" 64 64 translucent offset 32 64
+canvastexture "LMENF0" 64 64 translucent offset 32 64
+canvastexture "LMENG0" 64 64 translucent offset 32 64
+canvastexture "LMENH0" 64 64 translucent offset 32 64
+canvastexture "LMENI0" 64 64 translucent offset 32 64
+canvastexture "LMENJ0" 64 64 translucent offset 32 64
+canvastexture "LMENK0" 64 64 translucent offset 32 64
+canvastexture "LNLGA0" 64 64 translucent offset -128 -97
+canvastexture "LNLGB0" 64 64 translucent offset -128 -97
+canvastexture "LNLGC0" 64 64 translucent offset -128 -97
+canvastexture "LNLGD0" 64 64 translucent offset -128 -97
+canvastexture "LNLGE0" 64 64 translucent offset -128 -97
+canvastexture "LCOBA0" 64 64 translucent offset -128 -97
+canvastexture "LCOBB0" 64 64 translucent offset -128 -97
+canvastexture "LCOBC0" 64 64 translucent offset -128 -97
+canvastexture "LCOBD0" 64 64 translucent offset -128 -97
+canvastexture "LCOBE0" 64 64 translucent offset -128 -97
+canvastexture "LTKNA0" 64 64 translucent offset -128 -97
+canvastexture "LTKNB0" 64 64 translucent offset -128 -97
+canvastexture "LTKNC0" 64 64 translucent offset -128 -97
+canvastexture "LTKND0" 64 64 translucent offset -128 -97
+canvastexture "LTKNE0" 64 64 translucent offset -128 -97
+canvastexture "LFTRA0" 64 64 translucent offset 32 32
+canvastexture "LFTRB0" 64 64 translucent offset 32 32
+canvastexture "LFTRC0" 64 64 translucent offset 32 32
+canvastexture "LFTRD0" 64 64 translucent offset 32 32
+canvastexture "LFHTA0" 64 64 translucent offset 32 64
+canvastexture "LFHTB0" 64 64 translucent offset 32 64
+canvastexture "LFHTC0" 64 64 translucent offset 32 64
+canvastexture "L018X0" 64 64 translucent offset 32 64
+canvastexture "L018Y0" 64 64 translucent offset 32 64
+canvastexture "L018Z0" 64 64 translucent offset 32 64
+canvastexture "L019A0" 64 64 translucent offset 32 64
+canvastexture "L019B0" 64 64 translucent offset 32 64
+canvastexture "LTRCA0" 64 64 translucent offset 32 64
+canvastexture "LTRCB0" 64 64 translucent offset 32 64
+canvastexture "LTRCC0" 64 64 translucent offset 32 64
+canvastexture "LTRCD0" 64 64 translucent offset 32 64
+canvastexture "L019G0" 64 64 translucent offset 32 64
+canvastexture "L019H0" 64 64 translucent offset 32 64
+canvastexture "L019I0" 64 64 translucent offset 32 32
+canvastexture "L019J0" 64 64 translucent offset 32 64
+canvastexture "L019K0" 64 64 translucent offset 32 64
+canvastexture "L019L0" 64 64 translucent offset 32 64
+canvastexture "LGNTA0" 64 64 translucent offset 32 32
+canvastexture "LGNTB0" 64 64 translucent offset 32 32
+canvastexture "LGNTC0" 64 64 translucent offset 32 32
+canvastexture "LGNTD0" 64 64 translucent offset 32 32
+canvastexture "LGNTE0" 64 64 translucent offset 32 64
+canvastexture "LGNTF0" 64 64 translucent offset 32 64
+canvastexture "LGNTG0" 64 64 translucent offset 32 64
+canvastexture "LGNTH0" 64 64 translucent offset 32 64
