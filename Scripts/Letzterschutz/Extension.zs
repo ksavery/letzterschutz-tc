@@ -65,6 +65,10 @@ class LetzterschutzExtension : GameExtension
 		return "";
 	}
 
+	// LETZTER.EXE's MovePWalls stops at pwallstate > 0x180 (id's is > 256), so every pushwall
+	// slides three tiles; level 1's west secret needs the third
+	override int PushwallMoves(String game, int setting) { return LetzterschutzGame.IsGame(game) ? 3 : setting; }
+
 	override int DoorSound(String game, PolyobjectHandle po, bool pushwall)
 	{
 		if (LetzterschutzGame.IsGame(game)) { return pushwall ? 12 : 11; }
@@ -154,12 +158,16 @@ class LetzterschutzExtension : GameExtension
 		if (skill > 3) { mo.skillhealth0 = mo.skillhealth3; }
 	}
 
-	// LET's own status bar (VGAGRAPH 86-130, Wolf3D 1.4 layout; WolfModBase/StatusBar.zs)
+	// LET's own status bar (VGAGRAPH 86-130, Wolf3D 1.4 layout; WolfModBase/StatusBar.zs).
+	// LET's three added weapons have their own pictures after the faces: napalm
+	// launcher 135, Cobra gun 136, throwing knife 137.
 	override bool DrawStatusBar(String game, ClassicStatusBar sb, int points, int lives)
 	{
 		ParsedMap pm = MapHandler.GetCurrentMap();
 		if (!pm || !LetzterschutzGame.IsGame(pm.extension)) { return false; }
 		int f = LetzterschutzGame.SlotOf(pm) % 10;
-		return WolfModStatusBar.Draw(sb, "LETV", f == 9 ? 0 : f + 1, points, lives); // DrawLevel: mapon 9 shows 0
+		Weapon w = sb.CPlayer ? sb.CPlayer.ReadyWeapon : null;
+		int pic = w is "LetNapalmLauncher" ? 135 : w is "LetCobraGun" ? 136 : w is "LetThrowingKnife" ? 137 : -1;
+		return WolfModStatusBar.Draw(sb, "LETV", f == 9 ? 0 : f + 1, points, lives, weaponpic: pic); // DrawLevel: mapon 9 shows 0
 	}
 }
